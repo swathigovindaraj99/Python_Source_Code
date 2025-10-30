@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: pink;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    #one{
+      background-color: lightseagreen;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.5em;
+    }
+
+    #main {
+      display: flex;
+      flex: 1;
+      padding: 10px;
+    }
+
+    #two {
+      background-color: teal;
+      color: white;
+      padding: 20px;
+      width: 25%;
+      box-sizing: border-box;
+    }
+
+    #three{
+      background-color: lightcoral;
+      flex: 1;
+      padding: 20px;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .images {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .images div {
+      width: 100px;
+      height: 100px;
+      background-color: lightgray;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+    }
+     #footer {
+      background-color: lightseagreen;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <div id="one">Header</div>
+    <div id="main">
+    <div id ="two">Aside</div>
+    <div id="three">
+      <h2>Article</h2>
+      <div class="images">
+        <div>Image</div>
+        <div>Image</div>
+        <div>Image</div>
+      </div>
+    </div>
+  </div>
+  <div id="footer">Footer</div>
+</body>
+</html>

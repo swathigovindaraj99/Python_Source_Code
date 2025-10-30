@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <style>
+        #two{
+            text-align: center;
+            color: white;
+            background-color: black;
+        }
+        #one{
+            text-align: center;
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            gap:10px;
+            background-color:transparent;
+        }
+        body{
+            background-image: url(./photos/pizza.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            height: auto;
+            width: auto;
+            opacity: 0.9;
+        }
+        @media screen and (max-width:800px) {
+            #one{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+        }
+        @media screen and (max-width:600px) {
+            #one{
+                grid-template-columns: 1fr 1fr;
+            }
+            
+        }
+        @media screen and (max-width:500px) {
+            #one{
+                grid-template-columns: 1fr;
+            }
+        }
+        img{
+            height:200px;
+            width:200px;
+            background-color: black;
+            
+        }
+        #one h3{
+            color: white;
+            background-color: black;
+        }
+        #one h2{
+            color: white;
+            background-color: none;
+        }
+        #one h2:hover{
+            background-color: black;
+            transition-property: background-color;
+            transition-duration: 1s;
+        }
+        
+    </style>
+</head>
+<body>
+    <h2 id="two">Restaurant Menu</h2>
+    <div id="one">
+        
+        <div>
+            <h3>Aadayar Andha Bhavan</h3>
+            <img src="./photos/A2b.jpg">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Dindhugal Thalapa Katti</h3>
+            <img src="./photos/Dindigul.jpg">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Namma Veedu Vasanth Bhavan</h3>
+            <img src="./photos/VBH.JPG">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Rashika</h3>
+            <img src="./photos/Rasika.jpg">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Bademiya</h3>
+            <img src="./photos/Bademiya.jpg">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Cafe mondegar</h3>
+            <img src="./photos/Cafe.JPG">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Indian Accent</h3>
+            <img src="./photos/IA.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>The Table</h3>
+            <img src="./photos/The Table.jpg">
+            <h2>Price range from 200 to 400</h2>
+
+        </div>
+        <div>
+            <h3>Avartana</h3>
+            <img src="./photos/avartana.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Badmaash</h3>
+            <img src="./photos/Badmaash.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Ghee Indian Restaurant</h3>
+            <img src="./photos/ghee.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Cumin Restaurant</h3>
+            <img src="./photos/cumin-restaurant-logo.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Asian Restaurant</h3>
+            <img src="./photos/ashiana-restaurant-logo.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Chai Pani</h3>
+            <img src="./photos/chai-pani-restaurant-log.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Himalaya Restaurant</h3>
+            <img src="./photos/himalaya-restaurant-logo.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+        <div>
+            <h3>Paper Dosa</h3>
+            <img src="./photos/paperdosa-restaurant-logo.jpg.webp">
+            <h2>Price range from 200 to 400</h2>
+        </div>
+
+    </div>
+    
+</body>
+</html>

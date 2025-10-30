@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic website</title>
+    <style>
+        #one{
+            text-align: center;
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-gap: 20px;
+        }
+        #one a:hover{
+            background-color: lightgrey;
+            color: black;
+            padding: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+        h1{
+            text-align: center;
+            color: black;
+        }
+        body{
+            background-color: lightskyblue;
+            height: auto;
+            width: auto;
+            margin: 20px;
+            border: 10px double black;
+            padding: 5px;
+        }
+        #one h3{
+            background-color: none;
+            color:brown;
+        }
+        #one h3:hover{
+            background-color: white;
+            color:black;
+            transition-property: background-color,color;
+            transition-duration: 3s;
+        }
+        img{
+            height:200px;
+            width:200px;
+            border-radius: 2px;
+            border: 2px solid black;
+        }
+        img:hover{
+            transform: scale(2.2);
+            transition-property: transform;
+            transition-duration: 2s;
+        }
+        @media screen and (max-width:800px) {
+            #one{
+                grid-template-columns: 1fr 1fr;
+            }
+            
+        }
+        @media screen and (max-width:600px) {
+            #one{
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Assignment</h1>
+    <div id="one">
+    <div>
+        <img src="./photos/task1.jpg">
+        <h3>The below given is the link for the first task and the image is the question.</h3>
+        <a href ="task1.html">Task 1</a>
+    </div>
+    <div>
+        <img src="./photos/task2.jpg">
+        <h3>The below given is the link for the second task and the image is the question.</h3>
+        <a href ="task2.html">Task 2</a>
+    </div>
+    <div>
+        <img src="./photos/task3.jpg">
+        <h3>The below given is the link for the third task and the image is the question.</h3>
+        <a href ="task3.html">Task 3</a>
+    </div>
+    <div>
+        <img src="./photos/task4.jpg">
+        <h3>The below given is the link for the fourth task and the image is the question.</h3>
+        <a href ="task4.html">Task 4</a>
+    </div>
+    <div>
+        <img src="./photos/task5.jpeg">
+        <h3>The below given is the link for the fifth task and the image is the question.</h3>
+        <a href ="task5.html">Task 5</a>
+    </div>
+    <div>
+        <img src="./photos/task6.jpeg">
+        <h3>The below given is the link for the sixth task and the image is the question.</h3>
+        <a href ="task6.html">Task 6</a>
+    </div>
+    </div>
+    <h2>Hello </h2>
+    <div>
+</body>
+</html>
